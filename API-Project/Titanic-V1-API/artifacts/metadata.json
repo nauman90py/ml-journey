@@ -23,5 +23,5 @@
     "Embarked"
   ],
   "test_accuracy": 0.8101,
-  "sklearn_version": "1.7.2"
+  "sklearn_version": "1.9.1"
 }
